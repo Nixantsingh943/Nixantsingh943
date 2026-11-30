@@ -7,6 +7,7 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=25&duration=2500&pause=900&color=00F7FF&center=true&vCenter=true&width=650&lines=Full+Stack+Web+Developer;Mobile+App+Developer;Tech+Blogger;Web3+Developer;DSA+Enthusiast" />
 
 
+
 ---
 
 ###  A Little About Me 
@@ -28,7 +29,7 @@ I am proficient in Java, Python, and JavaScript, with strong experience in mobil
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,js,react,html,css,tailwind,nodejs,express,python,java,mongodb,sqlite,git,github,gitlab,flutter,dart,kotlin,solidity,graphql,firebase,postman&perline=8" />
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,go,bash,react,nextjs,reactnative,html,css,tailwind,nodejs,express,graphql,flutter,dart,kotlin,mongodb,sqlite,postgres,firebase,docker,kubernetes,linux,cmake,git,github,gitlab,postman&perline=8" />
 
 <br/><br/>
 
