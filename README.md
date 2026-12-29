@@ -21,8 +21,7 @@ I am proficient in Java, Python, and JavaScript, with strong experience in mobil
 - How to reach me: [Email-(niahuthakurnishant943@gmail.com)]
 - Funfact: I forget things very quickly, so I write clean code and good comments 😄.
 
-  [![Portfolio](https://img.shields.io/badge/My%20Portfolio-Website-orange?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nishant-portfolio-gezh.vercel.app)
-
+ 
 ---
 
 <h2 align="center">🛠️ Skills</h2>
