@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="42" viewBox="0 0 168 42" role="img" aria-label="View Nishant Singh&#x27;s 5 merged team PRs on TanmayThakur2209/Resume-Mountain">
+  <title>View Nishant Singh&#x27;s 5 merged team PRs on TanmayThakur2209/Resume-Mountain</title>
+  <desc>MY 5 TEAM PRs action button</desc>
+  <rect x="0.75" y="0.75" width="166.5" height="40.5" rx="8" fill="#042F2E" stroke="#00D4AA" stroke-opacity="0.72" stroke-width="1.2" />
+  <line x1="12" y1="1.6" x2="156" y2="1.6" stroke="#00D4AA" stroke-opacity="0.45" stroke-width="1" />
+  <path d="M 1,9 V 2 Q 1,1 2,1 H 9" fill="none" stroke="#00D4AA" stroke-width="1.4" opacity="0.8" transform="translate(3,3)" />
+  <g transform="translate(16,13.0)" fill="none" stroke="#00D4AA" stroke-width="1.4" stroke-linecap="round"><circle cx="4" cy="3.5" r="1.8" /><circle cx="4" cy="12.5" r="1.8" /><circle cx="12" cy="12.5" r="1.8" /><line x1="4" y1="5.3" x2="4" y2="10.7" /><path d="M 12,10.7 V 6 Q 12,3.5 9.5,3.5 H 7" /></g>
+  <text x="40" y="25.1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#F1F5F9">MY 5 TEAM PRs</text>
+</svg>

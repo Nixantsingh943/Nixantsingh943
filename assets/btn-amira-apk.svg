@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="146" height="42" viewBox="0 0 146 42" role="img" aria-label="Download AMIRA Android APK v1.0.0 release">
+  <title>Download AMIRA Android APK v1.0.0 release</title>
+  <desc>APK v1.0.0 action button</desc>
+  <rect x="0.75" y="0.75" width="144.5" height="40.5" rx="8" fill="#162032" stroke="#818CF8" stroke-opacity="0.72" stroke-width="1.2" />
+  <line x1="12" y1="1.6" x2="134" y2="1.6" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1" />
+  <path d="M 1,9 V 2 Q 1,1 2,1 H 9" fill="none" stroke="#818CF8" stroke-width="1.4" opacity="0.8" transform="translate(3,3)" />
+  <g transform="translate(16,13.0)" fill="none" stroke="#818CF8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="2" x2="8" y2="10.5" /><polyline points="4.5,7 8,10.5 11.5,7" /><line x1="3" y1="13.5" x2="13" y2="13.5" /></g>
+  <text x="40" y="25.1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#F1F5F9">APK v1.0.0</text>
+</svg>

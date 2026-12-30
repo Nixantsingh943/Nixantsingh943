@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="42" viewBox="0 0 168 42" role="img" aria-label="Read Nishant Singh&#x27;s engineering blog on Hashnode">
+  <title>Read Nishant Singh&#x27;s engineering blog on Hashnode</title>
+  <desc>HASHNODE action button</desc>
+  <rect x="0.75" y="0.75" width="166.5" height="40.5" rx="8" fill="#162032" stroke="#818CF8" stroke-opacity="0.72" stroke-width="1.2" />
+  <line x1="12" y1="1.6" x2="156" y2="1.6" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1" />
+  <path d="M 1,9 V 2 Q 1,1 2,1 H 9" fill="none" stroke="#818CF8" stroke-width="1.4" opacity="0.8" transform="translate(3,3)" />
+  <g transform="translate(16,13.0)" fill="none" stroke="#818CF8" stroke-width="1.5" stroke-linejoin="round"><polygon points="8,1.5 14,5 14,11 8,14.5 2,11 2,5" /><circle cx="8" cy="8" r="2.2" fill="#818CF8" /></g>
+  <text x="40" y="25.1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#F1F5F9">HASHNODE</text>
+</svg>

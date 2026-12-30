@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="221" viewBox="0 0 440 221" role="img" aria-label="Resume Mountain — Evidence-Grounded Recruitment Intelligence">
+  <title>Resume Mountain — Evidence-Grounded Recruitment Intelligence</title>
+  <desc>Resume Mountain: Evidence-grounded recruitment intelligence platform built for a hackathon. Contributed 5 merged team PRs covering security, rubric filters, validation, tests &amp; docs.</desc>
+  <defs>
+    <style>
+    .title-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .pulse {
+      animation: pulse-beacon 2.2s ease-in-out infinite;
+    }
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulse-ring 2.2s ease-out infinite;
+    }
+    .grow {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: bar-grow 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    @keyframes pulse-beacon {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.48; }
+    }
+    @keyframes pulse-ring {
+      0% { transform: scale(1); opacity: 0.75; }
+      70%, 100% { transform: scale(2.4); opacity: 0; }
+    }
+    @keyframes bar-grow {
+      0% { transform: scaleY(0.06); opacity: 0.35; }
+      100% { transform: scaleY(1); opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .pulse-ring, .grow {
+        animation: none !important;
+        transform: none !important;
+        opacity: 1 !important;
+      }
+      .pulse-ring {
+        opacity: 0 !important;
+      }
+    }
+</style>
+    <pattern id="dots-proj-resumemountain-m" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.95" fill="#1B263B" opacity="0.72" />
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="439" height="220" rx="12" fill="#07090F" stroke="#1E293B" stroke-width="1" />
+  <rect x="1" y="1" width="438" height="219" rx="11" fill="url(#dots-proj-resumemountain-m)" />
+
+  <rect x="12" y="6" width="416" height="209" rx="10"
+        fill="#0F141F" stroke="#1E293B" stroke-opacity="1" stroke-width="1" />
+  
+  <rect x="12" y="18" width="3" height="185" rx="1.5" fill="#818CF8" />
+  <g fill="none" stroke="#818CF8" stroke-width="1.6" stroke-linecap="square" opacity="0.45"><path d="M 18,20 V 12 H 26" /><path d="M 414,12 H 422 V 20" /><path d="M 18,201 V 209 H 26" /><path d="M 414,209 H 422 V 201" /></g>
+
+  <rect x="30" y="20" width="50.3" height="19" rx="6" fill="#162032" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1" />
+<text x="37" y="33.1" class="mono" font-size="8.8" font-weight="600" letter-spacing="0.5" fill="#818CF8">SYS-03</text>
+  <rect x="86.3" y="20" width="97.3" height="19" rx="6" fill="#162032" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1" />
+<text x="94.3" y="33.1" class="mono" font-size="8.5" font-weight="600" letter-spacing="0.45" fill="#818CF8">TEAM HACKATHON</text>
+  <text x="30" y="67" class="title-sans" font-size="22" font-weight="700"
+        fill="#F1F5F9">Resume Mountain</text>
+  <rect x="30" y="76" width="247.6" height="18" rx="6" fill="#0B1019" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1" />
+<circle cx="40.5" cy="85.0" r="3" fill="#F59E0B" />
+<text x="50" y="88.6" class="mono" font-size="8.2" font-weight="600" letter-spacing="0.35" fill="#F59E0B">FORK OF TANMAYTHAKUR2209/RESUME-MOUNTAIN</text>
+  <text x="30" y="126" class="title-sans" font-size="11.8" fill="#F1F5F9" opacity="0.90">Evidence-grounded recruitment intelligence platform built for a</text>
+<text x="30" y="143" class="title-sans" font-size="11.8" fill="#F1F5F9" opacity="0.90">hackathon. Contributed 5 merged team PRs covering security, rubric</text>
+<text x="30" y="160" class="title-sans" font-size="11.8" fill="#F1F5F9" opacity="0.90">filters, validation, tests &amp; docs.</text>
+  <rect x="30" y="177" width="78.5" height="22" rx="5" fill="#162032" stroke="#334155" stroke-width="1" />
+<circle cx="39" cy="188.0" r="2" fill="#818CF8" opacity="0.85" />
+<text x="45" y="191.5" class="mono" font-size="9.2" fill="#F1F5F9">TypeScript</text>
+<rect x="114.5" y="177" width="60.3" height="22" rx="5" fill="#162032" stroke="#334155" stroke-width="1" />
+<circle cx="123.5" cy="188.0" r="2" fill="#818CF8" opacity="0.85" />
+<text x="129.5" y="191.5" class="mono" font-size="9.2" fill="#F1F5F9">PLpgSQL</text>
+<rect x="180.8" y="177" width="36.1" height="22" rx="5" fill="#162032" stroke="#334155" stroke-width="1" />
+<circle cx="189.8" cy="188.0" r="2" fill="#818CF8" opacity="0.85" />
+<text x="195.8" y="191.5" class="mono" font-size="9.2" fill="#F1F5F9">CSS</text>
+<rect x="222.9" y="177" width="42.2" height="22" rx="5" fill="#162032" stroke="#334155" stroke-width="1" />
+<circle cx="231.9" cy="188.0" r="2" fill="#818CF8" opacity="0.85" />
+<text x="237.9" y="191.5" class="mono" font-size="9.2" fill="#F1F5F9">HTML</text>
+</svg>

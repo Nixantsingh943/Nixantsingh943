@@ -1,0 +1,234 @@
+{
+  "username": "Nixantsingh943",
+  "source": "github-graphql",
+  "updated_at": "2026-12-30T23:33:54Z",
+  "window_label": "LAST 12 MONTHS",
+  "contributions": 538,
+  "commits": 397,
+  "external_merged_prs": 52,
+  "issues": 53,
+  "oss_prs": {
+    "meshery/meshery": {
+      "merged": 46,
+      "open": 0
+    },
+    "blowhorn-ai/blowhorn-site": {
+      "merged": 5,
+      "open": 0
+    },
+    "kunchenguid/no-mistakes": {
+      "merged": 1,
+      "open": 1
+    }
+  },
+  "weekly_contributions": [
+    {
+      "week_start": "2026-01-04",
+      "count": 0
+    },
+    {
+      "week_start": "2026-01-11",
+      "count": 5
+    },
+    {
+      "week_start": "2026-01-18",
+      "count": 1
+    },
+    {
+      "week_start": "2026-01-25",
+      "count": 2
+    },
+    {
+      "week_start": "2026-02-01",
+      "count": 5
+    },
+    {
+      "week_start": "2026-02-08",
+      "count": 0
+    },
+    {
+      "week_start": "2026-02-15",
+      "count": 0
+    },
+    {
+      "week_start": "2026-02-22",
+      "count": 0
+    },
+    {
+      "week_start": "2026-03-01",
+      "count": 0
+    },
+    {
+      "week_start": "2026-03-08",
+      "count": 3
+    },
+    {
+      "week_start": "2026-03-15",
+      "count": 14
+    },
+    {
+      "week_start": "2026-03-22",
+      "count": 2
+    },
+    {
+      "week_start": "2026-03-29",
+      "count": 0
+    },
+    {
+      "week_start": "2026-04-05",
+      "count": 0
+    },
+    {
+      "week_start": "2026-04-12",
+      "count": 1
+    },
+    {
+      "week_start": "2026-04-19",
+      "count": 0
+    },
+    {
+      "week_start": "2026-04-26",
+      "count": 0
+    },
+    {
+      "week_start": "2026-05-03",
+      "count": 0
+    },
+    {
+      "week_start": "2026-05-10",
+      "count": 0
+    },
+    {
+      "week_start": "2026-05-17",
+      "count": 0
+    },
+    {
+      "week_start": "2026-05-24",
+      "count": 0
+    },
+    {
+      "week_start": "2026-05-31",
+      "count": 0
+    },
+    {
+      "week_start": "2026-06-07",
+      "count": 0
+    },
+    {
+      "week_start": "2026-06-14",
+      "count": 0
+    },
+    {
+      "week_start": "2026-06-21",
+      "count": 0
+    },
+    {
+      "week_start": "2026-06-28",
+      "count": 0
+    },
+    {
+      "week_start": "2026-07-05",
+      "count": 3
+    },
+    {
+      "week_start": "2026-07-12",
+      "count": 0
+    },
+    {
+      "week_start": "2026-07-19",
+      "count": 0
+    },
+    {
+      "week_start": "2026-07-26",
+      "count": 0
+    },
+    {
+      "week_start": "2026-08-02",
+      "count": 0
+    },
+    {
+      "week_start": "2026-08-09",
+      "count": 0
+    },
+    {
+      "week_start": "2026-08-16",
+      "count": 0
+    },
+    {
+      "week_start": "2026-08-23",
+      "count": 0
+    },
+    {
+      "week_start": "2026-08-30",
+      "count": 0
+    },
+    {
+      "week_start": "2026-09-06",
+      "count": 0
+    },
+    {
+      "week_start": "2026-09-13",
+      "count": 0
+    },
+    {
+      "week_start": "2026-09-20",
+      "count": 0
+    },
+    {
+      "week_start": "2026-09-27",
+      "count": 0
+    },
+    {
+      "week_start": "2026-10-04",
+      "count": 0
+    },
+    {
+      "week_start": "2026-10-11",
+      "count": 0
+    },
+    {
+      "week_start": "2026-10-18",
+      "count": 0
+    },
+    {
+      "week_start": "2026-10-25",
+      "count": 0
+    },
+    {
+      "week_start": "2026-11-01",
+      "count": 7
+    },
+    {
+      "week_start": "2026-11-08",
+      "count": 82
+    },
+    {
+      "week_start": "2026-11-15",
+      "count": 34
+    },
+    {
+      "week_start": "2026-11-22",
+      "count": 36
+    },
+    {
+      "week_start": "2026-11-29",
+      "count": 41
+    },
+    {
+      "week_start": "2026-12-06",
+      "count": 46
+    },
+    {
+      "week_start": "2026-12-13",
+      "count": 101
+    },
+    {
+      "week_start": "2026-12-20",
+      "count": 126
+    },
+    {
+      "week_start": "2026-12-27",
+      "count": 29
+    }
+  ]
+}

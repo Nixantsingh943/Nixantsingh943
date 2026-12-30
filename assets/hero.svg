@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="286" viewBox="0 0 880 286" role="img" aria-label="Nishant Singh — Obsidian Telemetry Deck">
+  <title>Nishant Singh — Obsidian Telemetry Deck</title>
+  <desc>Nishant Singh (Nixantsingh943), NIT Hamirpur • India. Status: OPEN TO COLLAB.</desc>
+  <defs>
+    <style>
+    .title-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .pulse {
+      animation: pulse-beacon 2.2s ease-in-out infinite;
+    }
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulse-ring 2.2s ease-out infinite;
+    }
+    .grow {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: bar-grow 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    @keyframes pulse-beacon {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.48; }
+    }
+    @keyframes pulse-ring {
+      0% { transform: scale(1); opacity: 0.75; }
+      70%, 100% { transform: scale(2.4); opacity: 0; }
+    }
+    @keyframes bar-grow {
+      0% { transform: scaleY(0.06); opacity: 0.35; }
+      100% { transform: scaleY(1); opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .pulse-ring, .grow {
+        animation: none !important;
+        transform: none !important;
+        opacity: 1 !important;
+      }
+      .pulse-ring {
+        opacity: 0 !important;
+      }
+    }
+</style>
+    <pattern id="dots-hero-d" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.95" fill="#1B263B" opacity="0.72" />
+    </pattern>
+
+    <linearGradient id="hero-topbar-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D4AA" />
+      <stop offset="52%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.7" />
+    </linearGradient>
+    <radialGradient id="hero-glow-d" cx="16%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#00D4AA" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0F141F" stop-opacity="0" />
+    </radialGradient>  </defs>
+  <rect x="0.5" y="0.5" width="879" height="285" rx="12" fill="#07090F" stroke="#1E293B" stroke-width="1" />
+  <rect x="1" y="1" width="878" height="284" rx="11" fill="url(#dots-hero-d)" />
+
+  <rect x="16" y="14" width="848" height="258" rx="10"
+        fill="#0F141F" stroke="#1E293B" stroke-width="1" />
+  <rect x="16" y="14" width="848" height="258" rx="10"
+        fill="url(#hero-glow-d)" />
+  <rect x="16" y="14" width="848" height="3" rx="1.5"
+        fill="url(#hero-topbar-d)" />
+  <g fill="none" stroke="#00D4AA" stroke-width="1.6" stroke-linecap="square" opacity="0.65"><path d="M 24,35 V 24 H 35" /><path d="M 845,24 H 856 V 35" /><path d="M 24,253 V 264 H 35" /><path d="M 845,264 H 856 V 253" /></g>
+
+  <line x1="16" y1="63" x2="864" y2="63"
+        stroke="#1E293B" stroke-width="1" />
+  <text x="42" y="43" class="mono" font-size="10.5" font-weight="600"
+        letter-spacing="1.4" fill="#94A3B8">OBSIDIAN TELEMETRY DECK  //  REV 2.6</text>
+  <rect x="707.0" y="27" width="133.0" height="24" rx="6" fill="#042F2E" stroke="#00D4AA" stroke-opacity="0.55" stroke-width="1" />
+<circle class="pulse-ring" cx="721.5" cy="39.0" r="3.4" fill="#00D4AA" />
+<circle class="pulse" cx="721.5" cy="39.0" r="3.4" fill="#00D4AA" />
+<text x="731.0" y="42.6" class="mono" font-size="10" font-weight="600" letter-spacing="0.7" fill="#00D4AA">OPEN TO COLLAB</text>
+
+  <text x="44" y="117" class="title-sans" font-size="40"
+        font-weight="700" letter-spacing="-0.6" fill="#F1F5F9">Nishant Singh</text>
+  <text x="46" y="144" class="mono" font-size="13"
+        fill="#38BDF8">@Nixantsingh943</text>
+  <text x="182.8" y="144" class="mono" font-size="12.5"
+        fill="#94A3B8">•  NIT Hamirpur • India</text>
+
+  <rect x="44" y="162" width="102.5" height="24" rx="6" fill="#162032" stroke="#00D4AA" stroke-opacity="0.55" stroke-width="1" />
+<circle cx="57.5" cy="174.0" r="3" fill="#00D4AA" />
+<text x="67" y="177.6" class="mono" font-size="10" font-weight="600" letter-spacing="0.65" fill="#00D4AA">FULL-STACK</text><rect x="156.5" y="162" width="123.4" height="24" rx="6" fill="#162032" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1" />
+<circle cx="170.0" cy="174.0" r="3" fill="#38BDF8" />
+<text x="179.5" y="177.6" class="mono" font-size="10" font-weight="600" letter-spacing="0.65" fill="#38BDF8">MOBILE / EXPO</text><rect x="289.9" y="162" width="95.6" height="24" rx="6" fill="#162032" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1" />
+<circle cx="303.4" cy="174.0" r="3" fill="#818CF8" />
+<text x="312.9" y="177.6" class="mono" font-size="10" font-weight="600" letter-spacing="0.65" fill="#818CF8">AI AGENTS</text><rect x="395.5" y="162" width="109.5" height="24" rx="6" fill="#162032" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1" />
+<circle cx="409.0" cy="174.0" r="3" fill="#F59E0B" />
+<text x="418.5" y="177.6" class="mono" font-size="10" font-weight="600" letter-spacing="0.65" fill="#F59E0B">OPEN SOURCE</text>
+  
+  <g transform="translate(746,128)">
+    <circle cx="0" cy="0" r="62" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="3 5" />
+    <circle cx="0" cy="0" r="46" fill="#0B1019" fill-opacity="0.7" stroke="#00D4AA" stroke-opacity="0.45" stroke-width="1.2" />
+    <path d="M -32,-22 A 39,39 0 0 1 22,-32" fill="none" stroke="#00D4AA" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M 32,22 A 39,39 0 0 1 -22,32" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" />
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#1E293B" stroke-width="1" />
+    <line x1="-68" y1="0" x2="-50" y2="0" stroke="#00D4AA" stroke-width="1.2" opacity="0.75" />
+    <line x1="50" y1="0" x2="68" y2="0" stroke="#00D4AA" stroke-width="1.2" opacity="0.75" />
+    <line x1="0" y1="-68" x2="0" y2="-50" stroke="#38BDF8" stroke-width="1.2" opacity="0.75" />
+    <line x1="0" y1="50" x2="0" y2="68" stroke="#38BDF8" stroke-width="1.2" opacity="0.75" />
+    <polygon points="0,-16 14,0 0,16 -14,0" fill="#042F2E" stroke="#00D4AA" stroke-width="1.5" />
+    <circle class="pulse-ring" cx="0" cy="0" r="4.5" fill="#00D4AA" />
+    <circle class="pulse" cx="0" cy="0" r="4" fill="#00D4AA" />
+    <circle cx="32" cy="-32" r="2.6" fill="#F59E0B" />
+    <circle cx="-36" cy="24" r="2.4" fill="#818CF8" />
+    <text x="0" y="80" text-anchor="middle" class="mono" font-size="8.5" letter-spacing="1.2" fill="#64748B">UNIT // NTH-943</text>
+  </g>
+
+  <rect x="44" y="202" width="792" height="64" rx="7"
+        fill="#0B1019" stroke="#1E293B" stroke-width="1" />
+  <rect x="44" y="210" width="3" height="48" rx="1.5"
+        fill="#00D4AA" />
+  <text x="60" y="226" class="title-sans" font-size="13.5" fill="#F1F5F9" opacity="0.92">Software developer at NIT Hamirpur building scalable full-stack web apps, mobile products, and multi-agent AI systems. I</text>
+<text x="60" y="247" class="title-sans" font-size="13.5" fill="#F1F5F9" opacity="0.92">combine strong DSA and system design fundamentals with clean, well-documented code.</text>
+
+  <text x="44" y="258" class="mono" font-size="9.5"
+        letter-spacing="0.8" fill="#64748B">HOST: GITHUB.COM/NIXANTSINGH943</text>
+  <text x="836" y="258" text-anchor="end" class="mono"
+        font-size="9.5" letter-spacing="0.8" fill="#64748B">MODE: OBSIDIAN COMMAND  •  STATIC SVG DECK</text>
+</svg>

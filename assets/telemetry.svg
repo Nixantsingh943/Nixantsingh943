@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="160" viewBox="0 0 880 160" role="img" aria-label="GitHub Telemetry KPI Summary">
+  <title>GitHub Telemetry KPI Summary</title>
+  <desc>Contributions: 538, Commits: 397, External merged PRs: 52, Issues: 53.</desc>
+  <defs>
+    <style>
+    .title-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .pulse {
+      animation: pulse-beacon 2.2s ease-in-out infinite;
+    }
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulse-ring 2.2s ease-out infinite;
+    }
+    .grow {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: bar-grow 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    @keyframes pulse-beacon {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.48; }
+    }
+    @keyframes pulse-ring {
+      0% { transform: scale(1); opacity: 0.75; }
+      70%, 100% { transform: scale(2.4); opacity: 0; }
+    }
+    @keyframes bar-grow {
+      0% { transform: scaleY(0.06); opacity: 0.35; }
+      100% { transform: scaleY(1); opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .pulse-ring, .grow {
+        animation: none !important;
+        transform: none !important;
+        opacity: 1 !important;
+      }
+      .pulse-ring {
+        opacity: 0 !important;
+      }
+    }
+</style>
+    <pattern id="dots-tlm-d" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.95" fill="#1B263B" opacity="0.72" />
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="879" height="159" rx="12" fill="#07090F" stroke="#1E293B" stroke-width="1" />
+  <rect x="1" y="1" width="878" height="158" rx="11" fill="url(#dots-tlm-d)" />
+
+  <rect x="16.0" y="16" width="201.5" height="104" rx="8"
+        fill="#0F141F" stroke="#1E293B" stroke-width="1" />
+  <rect x="16.0" y="16" width="201.5" height="2.5" rx="1.2" fill="#00D4AA" />
+  <text x="32.0" y="38" class="mono" font-size="9.5" letter-spacing="0.9"
+        fill="#94A3B8">CONTRIBUTIONS</text>
+  <text x="203.5" y="38" text-anchor="end" class="mono" font-size="8.5"
+        fill="#64748B">TLM-01</text>
+  <text x="32.0" y="78" class="mono" font-size="34" font-weight="700"
+        fill="#F1F5F9">538</text>
+  <text x="32.0" y="96" class="mono" font-size="9" letter-spacing="0.5"
+        fill="#00D4AA">LAST 12 MONTHS</text>
+  <rect x="32.0" y="106" width="169.5" height="3" rx="1.5"
+        fill="#162032" />
+  <rect x="32.0" y="106" width="169.5" height="3" rx="1.5"
+        fill="#00D4AA" opacity="0.9" />
+
+  <rect x="231.5" y="16" width="201.5" height="104" rx="8"
+        fill="#0F141F" stroke="#1E293B" stroke-width="1" />
+  <rect x="231.5" y="16" width="201.5" height="2.5" rx="1.2" fill="#38BDF8" />
+  <text x="247.5" y="38" class="mono" font-size="9.5" letter-spacing="0.9"
+        fill="#94A3B8">COMMITS</text>
+  <text x="419.0" y="38" text-anchor="end" class="mono" font-size="8.5"
+        fill="#64748B">TLM-02</text>
+  <text x="247.5" y="78" class="mono" font-size="34" font-weight="700"
+        fill="#F1F5F9">397</text>
+  <text x="247.5" y="96" class="mono" font-size="9" letter-spacing="0.5"
+        fill="#38BDF8">PUSHED TO REPOS</text>
+  <rect x="247.5" y="106" width="169.5" height="3" rx="1.5"
+        fill="#162032" />
+  <rect x="247.5" y="106" width="125.1" height="3" rx="1.5"
+        fill="#38BDF8" opacity="0.9" />
+
+  <rect x="447.0" y="16" width="201.5" height="104" rx="8"
+        fill="#0F141F" stroke="#1E293B" stroke-width="1" />
+  <rect x="447.0" y="16" width="201.5" height="2.5" rx="1.2" fill="#818CF8" />
+  <text x="463.0" y="38" class="mono" font-size="9.5" letter-spacing="0.9"
+        fill="#94A3B8">EXT. MERGED PRs</text>
+  <text x="634.5" y="38" text-anchor="end" class="mono" font-size="8.5"
+        fill="#64748B">TLM-03</text>
+  <text x="463.0" y="78" class="mono" font-size="34" font-weight="700"
+        fill="#F1F5F9">52</text>
+  <text x="463.0" y="96" class="mono" font-size="9" letter-spacing="0.5"
+        fill="#818CF8">3 VERIFIED ORGS</text>
+  <rect x="463.0" y="106" width="169.5" height="3" rx="1.5"
+        fill="#162032" />
+  <rect x="463.0" y="106" width="49.1" height="3" rx="1.5"
+        fill="#818CF8" opacity="0.9" />
+
+  <rect x="662.5" y="16" width="201.5" height="104" rx="8"
+        fill="#0F141F" stroke="#1E293B" stroke-width="1" />
+  <rect x="662.5" y="16" width="201.5" height="2.5" rx="1.2" fill="#F59E0B" />
+  <text x="678.5" y="38" class="mono" font-size="9.5" letter-spacing="0.9"
+        fill="#94A3B8">ISSUES OPENED</text>
+  <text x="850.0" y="38" text-anchor="end" class="mono" font-size="8.5"
+        fill="#64748B">TLM-04</text>
+  <text x="678.5" y="78" class="mono" font-size="34" font-weight="700"
+        fill="#F1F5F9">53</text>
+  <text x="678.5" y="96" class="mono" font-size="9" letter-spacing="0.5"
+        fill="#F59E0B">TRIAGE &amp; REPORTS</text>
+  <rect x="678.5" y="106" width="169.5" height="3" rx="1.5"
+        fill="#162032" />
+  <rect x="678.5" y="106" width="50.1" height="3" rx="1.5"
+        fill="#F59E0B" opacity="0.9" />
+<text x="20" y="145" class="mono" font-size="9.5" letter-spacing="0.8" fill="#64748B">TELEMETRY FEED // LIVE GRAPHQL SYNC  •  UPDATED 2026-12-30</text>
+<text x="860" y="145" text-anchor="end" class="mono" font-size="9.5" letter-spacing="0.8" fill="#64748B">WINDOW: PAST 12 MONTHS</text>
+</svg>

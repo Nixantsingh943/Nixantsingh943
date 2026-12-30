@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="42" viewBox="0 0 152 42" role="img" aria-label="Email Nishant Singh at niahuthakurnishant943@gmail.com">
+  <title>Email Nishant Singh at niahuthakurnishant943@gmail.com</title>
+  <desc>EMAIL action button</desc>
+  <rect x="0.75" y="0.75" width="150.5" height="40.5" rx="8" fill="#042F2E" stroke="#00D4AA" stroke-opacity="0.72" stroke-width="1.2" />
+  <line x1="12" y1="1.6" x2="140" y2="1.6" stroke="#00D4AA" stroke-opacity="0.45" stroke-width="1" />
+  <path d="M 1,9 V 2 Q 1,1 2,1 H 9" fill="none" stroke="#00D4AA" stroke-width="1.4" opacity="0.8" transform="translate(3,3)" />
+  <g transform="translate(16,13.0)" fill="none" stroke="#00D4AA" stroke-width="1.5" stroke-linejoin="round"><rect x="1.5" y="3.2" width="13" height="9.6" rx="1.8" /><polyline points="2,4 8,8.8 14,4" /></g>
+  <text x="40" y="25.1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#F1F5F9">EMAIL</text>
+</svg>
