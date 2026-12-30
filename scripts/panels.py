@@ -335,7 +335,7 @@ def render_hero(identity: dict, mobile: bool = False) -> str:
   <text x="{inner_x + 28}" y="{inner_y + card_h - 14}" class="mono" font-size="9.5"
         letter-spacing="0.8" fill="{COLORS['dim']}">HOST: GITHUB.COM/{esc(identity['handle'].upper())}</text>
   <text x="{inner_x + inner_w - 28}" y="{inner_y + card_h - 14}" text-anchor="end" class="mono"
-        font-size="9.5" letter-spacing="0.8" fill="{COLORS['dim']}">MODE: OBSIDIAN COMMAND  •  STATIC SVG DECK</text>"""
+        font-size="9.5" letter-spacing="0.8" fill="{COLORS['dim']}">STATUS: LIVE  •  NIT HAMIRPUR</text>"""
     else:
         inner_x = 12
         inner_w = w - 24
