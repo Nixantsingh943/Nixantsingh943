@@ -415,7 +415,7 @@ def render_hero(identity: dict, mobile: bool = False) -> str:
   {bio_text_svg}
 
   <text x="{inner_x + 18}" y="{inner_y + card_h - 16}" class="mono" font-size="9"
-        letter-spacing="0.7" fill="{COLORS['dim']}">OBSIDIAN TELEMETRY DECK  •  STATIC SVG</text>"""
+        letter-spacing="0.7" fill="{COLORS['dim']}">STATUS: LIVE  •  NIT HAMIRPUR</text>"""
 
     return svg_shell(
         w,
