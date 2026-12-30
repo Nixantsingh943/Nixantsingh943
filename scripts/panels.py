@@ -243,8 +243,9 @@ def render_hero(identity: dict, mobile: bool = False) -> str:
     if not mobile:
         bio_lines = wrap_text(identity["bio"], inner_w - 76, 13.5)
         bio_box_h = 22 + len(bio_lines) * 21
-        h = 286 + max(0, bio_box_h - 64)
-        card_h = h - inner_y * 2
+        bio_y = inner_y + 188
+        card_h = (bio_y - inner_y) + bio_box_h + 34
+        h = card_h + inner_y * 2
 
         status_svg, status_w = badge_pill(
             inner_x + inner_w - 22 - 156,
@@ -294,7 +295,6 @@ def render_hero(identity: dict, mobile: bool = False) -> str:
             roles_parts.append(rs)
             rx += rw + 10
 
-        bio_y = inner_y + 188
         bio_text_svg = "\n".join(
             f'<text x="{inner_x + 44}" y="{bio_y + 24 + i * 21}" class="title-sans" '
             f'font-size="13.5" fill="{COLORS["text"]}" opacity="0.92">{esc(line)}</text>'
@@ -340,7 +340,7 @@ def render_hero(identity: dict, mobile: bool = False) -> str:
         inner_x = 12
         inner_w = w - 24
         bio_lines = wrap_text(identity["bio"], inner_w - 52, 12.2)
-        bio_box_h = 20 + len(bio_lines) * 18.5
+        bio_box_h = 26 + len(bio_lines) * 18.5
 
         status_svg, status_w = badge_pill(
             0, 0, identity["status"], COLORS["cyber_teal"], surface=COLORS["deep_teal"],
@@ -374,12 +374,12 @@ def render_hero(identity: dict, mobile: bool = False) -> str:
             rx += rw + 8
         roles_end_y = ry + 22
 
-        bio_y = roles_end_y + 16
-        card_h = (bio_y - inner_y) + bio_box_h + 38
+        bio_y = roles_end_y + 20
+        card_h = (bio_y - inner_y) + bio_box_h + 56
         h = card_h + inner_y * 2
 
         bio_text_svg = "\n".join(
-            f'<text x="{inner_x + 32}" y="{bio_y + 22 + i * 18.5}" class="title-sans" '
+            f'<text x="{inner_x + 32}" y="{bio_y + 24 + i * 18.5}" class="title-sans" '
             f'font-size="12.2" fill="{COLORS["text"]}" opacity="0.92">{esc(line)}</text>'
             for i, line in enumerate(bio_lines)
         )
@@ -414,7 +414,7 @@ def render_hero(identity: dict, mobile: bool = False) -> str:
         fill="{COLORS['cyber_teal']}" />
   {bio_text_svg}
 
-  <text x="{inner_x + 18}" y="{inner_y + card_h - 14}" class="mono" font-size="9"
+  <text x="{inner_x + 18}" y="{inner_y + card_h - 16}" class="mono" font-size="9"
         letter-spacing="0.7" fill="{COLORS['dim']}">OBSIDIAN TELEMETRY DECK  •  STATIC SVG</text>"""
 
     return svg_shell(

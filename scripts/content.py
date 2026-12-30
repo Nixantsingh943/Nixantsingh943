@@ -7,8 +7,8 @@ IDENTITY = {
     "handle": "Nixantsingh943",
     "location": "NIT Hamirpur • India",
     "status": "OPEN TO COLLAB",
-    "deck_title": "OBSIDIAN TELEMETRY DECK",
-    "deck_rev": "REV 2.6",
+    "deck_title": "NIXANTSINGH943",
+    "deck_rev": "SYSTEM ONLINE",
     "roles": ["FULL-STACK", "MOBILE / EXPO", "AI AGENTS", "OPEN SOURCE"],
     "bio": (
         "Software developer at NIT Hamirpur building scalable full-stack web apps, "
