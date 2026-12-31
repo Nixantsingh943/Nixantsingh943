@@ -67,7 +67,7 @@
         fill="#94A3B8">PR #1871 merged, #1877 active</text>
 
   <rect x="36" y="91" width="612" height="2.5" rx="1.2" fill="#162032" />
-  <rect x="36" y="91" width="11.8" height="2.5" rx="1.2" fill="#F59E0B" />
+  <rect x="36" y="91" width="11.5" height="2.5" rx="1.2" fill="#F59E0B" />
 
   <line x1="668" y1="24" x2="668" y2="84"
         stroke="#1E293B" stroke-width="1" />
