@@ -1,12 +1,12 @@
 {
   "username": "Nixantsingh943",
   "source": "github-graphql",
-  "updated_at": "2026-12-30T23:33:54Z",
+  "updated_at": "2026-12-31T06:57:19Z",
   "window_label": "LAST 12 MONTHS",
-  "contributions": 538,
-  "commits": 397,
+  "contributions": 543,
+  "commits": 401,
   "external_merged_prs": 52,
-  "issues": 53,
+  "issues": 54,
   "oss_prs": {
     "meshery/meshery": {
       "merged": 46,
@@ -228,7 +228,7 @@
     },
     {
       "week_start": "2026-12-27",
-      "count": 29
+      "count": 34
     }
   ]
 }
