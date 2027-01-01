@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="84" viewBox="0 0 440 84" role="img" aria-label="Verified External Contributions">
   <title>Verified External Contributions</title>
-  <desc>01 // OPEN SOURCE TELEMETRY: Verified External Contributions — 58 MERGED EXTERNAL PRs</desc>
+  <desc>01 // OPEN SOURCE TELEMETRY: Verified External Contributions — 59 MERGED EXTERNAL PRs</desc>
   <defs>
     <style>
     .title-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
@@ -55,7 +55,7 @@
         fill="#00D4AA">01 // OPEN SOURCE TELEMETRY</text>
   <rect x="252.4" y="18" width="163.6" height="20" rx="6" fill="#042F2E" stroke="#00D4AA" stroke-opacity="0.55" stroke-width="1" />
 <circle cx="263.9" cy="28.0" r="3" fill="#00D4AA" />
-<text x="273.4" y="31.6" class="mono" font-size="9" font-weight="600" letter-spacing="0.45" fill="#00D4AA">58 MERGED EXTERNAL PRs</text>
+<text x="273.4" y="31.6" class="mono" font-size="9" font-weight="600" letter-spacing="0.45" fill="#00D4AA">59 MERGED EXTERNAL PRs</text>
   <text x="26" y="54" class="title-sans" font-size="16" font-weight="700"
         fill="#F1F5F9">Verified External Contributions</text>
   <text x="26" y="68" class="mono" font-size="9" fill="#64748B">Excludes hackathon team fork</text>
