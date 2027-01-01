@@ -64,5 +64,5 @@
         fill="#F1F5F9">blowhorn-ai/<tspan fill="#38BDF8">blowhorn-site</tspan></text>
   <text x="28" y="83" class="title-sans" font-size="11.5" fill="#94A3B8">CI checks &amp; site fixes</text>
   <rect x="28" y="106" width="384" height="3" rx="1.5" fill="#162032" />
-  <rect x="28" y="106" width="65.1" height="3" rx="1.5" fill="#38BDF8" />
+  <rect x="28" y="106" width="63.0" height="3" rx="1.5" fill="#38BDF8" />
 </svg>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="108" viewBox="0 0 880 108" role="img" aria-label="meshery/meshery — 46 MERGED">
-  <title>meshery/meshery — 46 MERGED</title>
-  <desc>meshery/meshery: 46 MERGED. Go server fixes, UI improvements &amp; codebase audits</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="108" viewBox="0 0 880 108" role="img" aria-label="meshery/meshery — 48 MERGED">
+  <title>meshery/meshery — 48 MERGED</title>
+  <desc>meshery/meshery: 48 MERGED. Go server fixes, UI improvements &amp; codebase audits</desc>
   <defs>
     <style>
     .title-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
@@ -67,16 +67,16 @@
         fill="#94A3B8">Go server fixes, UI improvements &amp; codebase audits</text>
 
   <rect x="36" y="91" width="612" height="2.5" rx="1.2" fill="#162032" />
-  <rect x="36" y="91" width="477.2" height="2.5" rx="1.2" fill="#00D4AA" />
+  <rect x="36" y="91" width="481.6" height="2.5" rx="1.2" fill="#00D4AA" />
 
   <line x1="668" y1="24" x2="668" y2="84"
         stroke="#1E293B" stroke-width="1" />
   <text x="756" y="58" text-anchor="middle" class="mono"
-        font-size="34" font-weight="700" fill="#F1F5F9">46</text>
+        font-size="34" font-weight="700" fill="#F1F5F9">48</text>
   <text x="756" y="76" text-anchor="middle" class="mono"
         font-size="9" letter-spacing="0.6" fill="#00D4AA">MERGED PRs</text>
   <text x="756" y="90" text-anchor="middle" class="mono"
-        font-size="8.5" fill="#64748B">78.0% SHARE</text>
+        font-size="8.5" fill="#64748B">78.7% SHARE</text>
   <text x="842" y="37" text-anchor="end" class="mono" font-size="13"
         fill="#94A3B8">↗</text>
 </svg>
