@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="108" viewBox="0 0 880 108" role="img" aria-label="blowhorn-ai/blowhorn-site — 8 MERGED">
-  <title>blowhorn-ai/blowhorn-site — 8 MERGED</title>
-  <desc>blowhorn-ai/blowhorn-site: 8 MERGED. CI checks &amp; site fixes</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="108" viewBox="0 0 880 108" role="img" aria-label="blowhorn-ai/blowhorn-site — 9 MERGED">
+  <title>blowhorn-ai/blowhorn-site — 9 MERGED</title>
+  <desc>blowhorn-ai/blowhorn-site: 9 MERGED. CI checks &amp; site fixes</desc>
   <defs>
     <style>
     .title-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
@@ -67,16 +67,16 @@
         fill="#94A3B8">CI checks &amp; site fixes</text>
 
   <rect x="36" y="91" width="612" height="2.5" rx="1.2" fill="#162032" />
-  <rect x="36" y="91" width="87.4" height="2.5" rx="1.2" fill="#38BDF8" />
+  <rect x="36" y="91" width="95.0" height="2.5" rx="1.2" fill="#38BDF8" />
 
   <line x1="668" y1="24" x2="668" y2="84"
         stroke="#1E293B" stroke-width="1" />
   <text x="756" y="58" text-anchor="middle" class="mono"
-        font-size="34" font-weight="700" fill="#F1F5F9">8</text>
+        font-size="34" font-weight="700" fill="#F1F5F9">9</text>
   <text x="756" y="76" text-anchor="middle" class="mono"
         font-size="9" letter-spacing="0.6" fill="#38BDF8">MERGED PRs</text>
   <text x="756" y="90" text-anchor="middle" class="mono"
-        font-size="8.5" fill="#64748B">14.3% SHARE</text>
+        font-size="8.5" fill="#64748B">15.5% SHARE</text>
   <text x="842" y="37" text-anchor="end" class="mono" font-size="13"
         fill="#94A3B8">↗</text>
 </svg>

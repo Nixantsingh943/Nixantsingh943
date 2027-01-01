@@ -1,23 +1,23 @@
 {
   "username": "Nixantsingh943",
   "source": "github-graphql",
-  "updated_at": "2026-12-31T19:14:11Z",
+  "updated_at": "2027-01-01T04:38:43Z",
   "window_label": "LAST 12 MONTHS",
-  "contributions": 555,
-  "commits": 406,
-  "external_merged_prs": 56,
-  "issues": 55,
+  "contributions": 560,
+  "commits": 408,
+  "external_merged_prs": 58,
+  "issues": 56,
   "oss_prs": {
     "meshery/meshery": {
       "merged": 46,
       "open": 0
     },
     "blowhorn-ai/blowhorn-site": {
-      "merged": 8,
+      "merged": 9,
       "open": 0
     },
     "kunchenguid/no-mistakes": {
-      "merged": 2,
+      "merged": 3,
       "open": 2
     }
   },
@@ -228,7 +228,7 @@
     },
     {
       "week_start": "2026-12-27",
-      "count": 46
+      "count": 51
     }
   ]
 }
