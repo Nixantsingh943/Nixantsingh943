@@ -67,7 +67,7 @@
         fill="#94A3B8">CI checks &amp; site fixes</text>
 
   <rect x="36" y="91" width="612" height="2.5" rx="1.2" fill="#162032" />
-  <rect x="36" y="91" width="100.3" height="2.5" rx="1.2" fill="#38BDF8" />
+  <rect x="36" y="91" width="95.6" height="2.5" rx="1.2" fill="#38BDF8" />
 
   <line x1="668" y1="24" x2="668" y2="84"
         stroke="#1E293B" stroke-width="1" />
@@ -76,7 +76,7 @@
   <text x="756" y="76" text-anchor="middle" class="mono"
         font-size="9" letter-spacing="0.6" fill="#38BDF8">MERGED PRs</text>
   <text x="756" y="90" text-anchor="middle" class="mono"
-        font-size="8.5" fill="#64748B">16.4% SHARE</text>
+        font-size="8.5" fill="#64748B">15.6% SHARE</text>
   <text x="842" y="37" text-anchor="end" class="mono" font-size="13"
         fill="#94A3B8">↗</text>
 </svg>
